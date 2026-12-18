@@ -1,7 +1,7 @@
 ---
 name: ai-resume-analyzer
 description: >-
-  Use when applying AI Resume Analyzer: Score resumes against job descriptions for ATS parseability, keyword gaps, and impact rewrites. Chấm điểm CV đối chiếu mô tả công việc, phát hiện thiếu hụt từ khóa ATS và viết lại thành tích.
+  Use when you need to score resumes against job descriptions for ATS parseability, keyword gaps, and impact rewrites | Kích hoạt khi cần chấm điểm CV đối chiếu mô tả công việc, phát hiện thiếu hụt từ khóa ATS và viết lại thành tích.
 ---
 
 # AI Resume Analyzer

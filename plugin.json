@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-resume-analyzer",
   "homepage": "https://github.com/vbc-official",
-  "description": "Score resumes against job descriptions for ATS parseability, keyword gaps, and impact rewrites. Chấm điểm CV đối chiếu mô tả công việc, phát hiện thiếu hụt từ khóa ATS và viết lại thành tích. Target: Job Seekers, Career Coaches / Người tìm việc, Tư vấn nghề nghiệp.",
+  "description": "Score resumes against job descriptions for ATS parseability, keyword gaps, and impact | Chấm điểm CV đối chiếu mô tả công việc, phát hiện thiếu hụt từ khóa ATS và viết lại thành tích",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Evaluate a resume or CV against a specific job description (JD) or target role",
