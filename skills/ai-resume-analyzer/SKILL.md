@@ -1,15 +1,7 @@
 ---
 name: ai-resume-analyzer
-description: "Score resumes against job descriptions for ATS parseability, keyword gaps, and impact rewrites. Chấm điểm CV đối chiếu mô tả công việc, phát hiện thiếu hụt từ khóa ATS và viết lại thành tích."
-metadata:
-  title: "AI Resume Analyzer"
-  group: "Global Bilingual"
-  target_users: "Job Seekers, Career Coaches / Người tìm việc, Tư vấn nghề nghiệp"
-  menu_categories:
-    - "Documents"
-    - "Writing"
-    - "Education"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Resume Analyzer: Score resumes against job descriptions for ATS parseability, keyword gaps, and impact rewrites. Chấm điểm CV đối chiếu mô tả công việc, phát hiện thiếu hụt từ khóa ATS và viết lại thành tích.
 ---
 
 # AI Resume Analyzer
